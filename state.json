@@ -33,7 +33,8 @@
    "49076913532557",
    "48940953884173",
    "48740748263565",
-   "50449951148429"
+   "50449951148429",
+   "50854070328845"
   ],
   "bedrock_release": [
    "50306516691853",
@@ -464,6 +465,15 @@
    "kind": "Java版 プレリリース",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-3",
    "verdict": "minor"
+  },
+  {
+   "source": "bedrock_beta",
+   "id": "50854070328845",
+   "title": "Minecraft Beta & Preview - 27.0.20",
+   "date": "2026-12-02T16:08:27Z",
+   "kind": "統合版 ベータ/プレビュー",
+   "url": "https://feedback.minecraft.net/hc/en-us/articles/50854070328845-Minecraft-Beta-Preview-27-0-20",
+   "verdict": "new"
   }
  ]
 }

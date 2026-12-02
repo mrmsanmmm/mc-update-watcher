@@ -660,4 +660,16 @@ DESCRIPTION:Java版 プレリリース\nhttps://www.minecraft.net/en-us/ar
 URL:https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-1
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:h-bedrock_beta-50854070328845@mc-update-watcher
+DTSTAMP:20261202T160827Z
+DTSTART:20261202T160827Z
+DTEND:20261202T162327Z
+SUMMARY:🆕 Minecraft Beta & Preview - 27.0.20（新要素あり）
+DESCRIPTION:統合版 ベータ/プレビュー\nhttps://feedback.minecraf
+ t.net/hc/en-us/articles/50854070328845-Minecraft-Beta-Preview-27-0-20
+URL:https://feedback.minecraft.net/hc/en-us/articles/50854070328845-Minecr
+ aft-Beta-Preview-27-0-20
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
