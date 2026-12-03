@@ -672,4 +672,15 @@ URL:https://feedback.minecraft.net/hc/en-us/articles/50854070328845-Minecr
  aft-Beta-Preview-27-0-20
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:h-news-https://www.minecraft.net/en-us/article/zoglin@mc-update-watche
+ r
+DTSTAMP:20261202T170000Z
+DTSTART:20261202T170000Z
+DTEND:20261202T171500Z
+SUMMARY:📢 Mob Menagerie: Zoglin（公式発表）
+DESCRIPTION:公式記事\nhttps://www.minecraft.net/en-us/article/zoglin
+URL:https://www.minecraft.net/en-us/article/zoglin
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
