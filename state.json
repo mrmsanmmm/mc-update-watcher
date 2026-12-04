@@ -68,7 +68,9 @@
    "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
    "https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-3",
    "https://www.minecraft.net/en-us/article/marketplace-content-december-2026",
-   "https://www.minecraft.net/en-us/article/zoglin"
+   "https://www.minecraft.net/en-us/article/zoglin",
+   "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1",
+   "https://www.minecraft.net/en-us/article/minecraft-stairs"
   ]
  },
  "history": [
@@ -493,6 +495,15 @@
    "date": "2026-12-03T12:29:10Z",
    "kind": "Java版 プレリリース",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1",
+   "verdict": "minor"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/minecraft-stairs",
+   "title": "Block of the Month: Stairs",
+   "date": "2026-12-03T17:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-stairs",
    "verdict": "minor"
   }
  ]
