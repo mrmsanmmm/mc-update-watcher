@@ -70,7 +70,8 @@
    "https://www.minecraft.net/en-us/article/marketplace-content-december-2026",
    "https://www.minecraft.net/en-us/article/zoglin",
    "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1",
-   "https://www.minecraft.net/en-us/article/minecraft-stairs"
+   "https://www.minecraft.net/en-us/article/minecraft-stairs",
+   "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date"
   ]
  },
  "history": [
@@ -504,6 +505,15 @@
    "date": "2026-12-03T17:00:00Z",
    "kind": "公式記事",
    "url": "https://www.minecraft.net/en-us/article/minecraft-stairs",
+   "verdict": "minor"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
+   "title": "Play the Deep Freeze on December 8",
+   "date": "2026-12-04T17:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
    "verdict": "minor"
   }
  ]
