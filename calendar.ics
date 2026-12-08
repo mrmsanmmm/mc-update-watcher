@@ -602,6 +602,19 @@ URL:https://feedback.minecraft.net/hc/en-us/articles/50306516691853-Minecr
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:h-bedrock_release-50315932701837@mc-update-watcher
+DTSTAMP:20261111T162052Z
+DTSTART:20261111T162052Z
+DTEND:20261111T163552Z
+SUMMARY:🎉 Minecraft: Bedrock Edition 26.70 Changelog（正式リリー
+ ス）
+DESCRIPTION:統合版 正式リリース\nhttps://feedback.minecraft.net/h
+ c/en-us/articles/50315932701837-Minecraft-Bedrock-Edition-26-70-Changelog
+URL:https://feedback.minecraft.net/hc/en-us/articles/50315932701837-Minecr
+ aft-Bedrock-Edition-26-70-Changelog
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:h-news-https://www.minecraft.net/en-us/article/twitchcon-gamedrop-feat
  ures@mc-update-watcher
 DTSTAMP:20261114T230200Z

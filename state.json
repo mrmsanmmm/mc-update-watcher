@@ -48,7 +48,8 @@
    "48826825649933",
    "48149564061965",
    "48021584755341",
-   "47787720931213"
+   "47787720931213",
+   "50315932701837"
   ],
   "news": [
    "https://www.minecraft.net/en-us/article/twitchcon-gamedrop-name",
@@ -384,6 +385,15 @@
    "kind": "統合版 修正版",
    "url": "https://feedback.minecraft.net/hc/en-us/articles/50306516691853-Minecraft-Bedrock-Edition-26-63-Hotfix-Changelog",
    "verdict": "past"
+  },
+  {
+   "source": "bedrock_release",
+   "id": "50315932701837",
+   "title": "Minecraft: Bedrock Edition 26.70 Changelog",
+   "date": "2026-11-11T16:20:52Z",
+   "kind": "統合版 正式リリース",
+   "url": "https://feedback.minecraft.net/hc/en-us/articles/50315932701837-Minecraft-Bedrock-Edition-26-70-Changelog",
+   "verdict": "release"
   },
   {
    "source": "news",
