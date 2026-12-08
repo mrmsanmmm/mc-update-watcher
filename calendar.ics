@@ -683,4 +683,15 @@ DESCRIPTION:公式記事\nhttps://www.minecraft.net/en-us/article/zoglin
 URL:https://www.minecraft.net/en-us/article/zoglin
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:h-java-26-4@mc-update-watcher
+DTSTAMP:20261208T095540Z
+DTSTART:20261208T095540Z
+DTEND:20261208T101040Z
+SUMMARY:🎉 Minecraft: Java Edition 26.4（正式リリース）
+DESCRIPTION:Java版 正式リリース\nhttps://www.minecraft.net/en-us/ar
+ ticle/minecraft-java-edition-26-4
+URL:https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
