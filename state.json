@@ -71,7 +71,9 @@
    "https://www.minecraft.net/en-us/article/zoglin",
    "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1",
    "https://www.minecraft.net/en-us/article/minecraft-stairs",
-   "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date"
+   "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
+   "https://www.minecraft.net/en-us/article/pillager-outpost",
+   "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2"
   ]
  },
  "history": [
@@ -469,6 +471,15 @@
    "date": "2026-12-01T14:59:33Z",
    "kind": "Java版 プレリリース",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-3",
+   "verdict": "minor"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/pillager-outpost",
+   "title": "Building Blocks: Pillager Outpost",
+   "date": "2026-12-01T17:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/pillager-outpost",
    "verdict": "minor"
   },
   {
