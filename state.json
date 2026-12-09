@@ -37,7 +37,8 @@
    "48940953884173",
    "48740748263565",
    "50449951148429",
-   "50854070328845"
+   "50854070328845",
+   "51028856552845"
   ],
   "bedrock_release": [
    "50306516691853",
@@ -577,6 +578,15 @@
    "kind": "公式記事",
    "url": "https://www.minecraft.net/en-us/article/play-deep-freeze",
    "verdict": "major"
+  },
+  {
+   "source": "bedrock_beta",
+   "id": "51028856552845",
+   "title": "Minecraft Beta & Preview - 27.0.22",
+   "date": "2026-12-09T16:01:45Z",
+   "kind": "統合版 ベータ/プレビュー",
+   "url": "https://feedback.minecraft.net/hc/en-us/articles/51028856552845-Minecraft-Beta-Preview-27-0-22",
+   "verdict": "new"
   }
  ]
 }
