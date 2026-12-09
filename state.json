@@ -76,7 +76,10 @@
    "https://www.minecraft.net/en-us/article/minecraft-stairs",
    "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
    "https://www.minecraft.net/en-us/article/pillager-outpost",
-   "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2"
+   "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2",
+   "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+   "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog",
+   "https://www.minecraft.net/en-us/article/play-deep-freeze"
   ]
  },
  "history": [
@@ -556,6 +559,24 @@
    "kind": "Java版 正式リリース",
    "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
    "verdict": "release"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+   "title": "Minecraft: Java Edition 26.4",
+   "date": "2026-12-08T15:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+   "verdict": "minor"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/play-deep-freeze",
+   "title": "Play the Deep Freeze today",
+   "date": "2026-12-08T17:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/play-deep-freeze",
+   "verdict": "major"
   }
  ]
 }
