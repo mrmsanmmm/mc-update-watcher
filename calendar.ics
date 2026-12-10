@@ -731,4 +731,16 @@ URL:https://feedback.minecraft.net/hc/en-us/articles/51028856552845-Minecr
  aft-Beta-Preview-27-0-22
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:h-java-26-4-1-release-candidate-1@mc-update-watcher
+DTSTAMP:20261210T100856Z
+DTSTART:20261210T100856Z
+DTEND:20261210T102356Z
+SUMMARY:🔄 Minecraft 26.4.1 Release Candidate 1（仕様変更あり）
+DESCRIPTION:Java版 プレリリース\nhttps://www.minecraft.net/en-us/ar
+ ticle/minecraft-26-4-1-release-candidate-1
+URL:https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candi
+ date-1
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -23,7 +23,8 @@
    "26-4-pre-release-3",
    "26-4-release-candidate-1",
    "26-4-release-candidate-2",
-   "26-4"
+   "26-4",
+   "26-4-1-release-candidate-1"
   ],
   "bedrock_beta": [
    "50285693907213",
@@ -589,6 +590,15 @@
    "kind": "統合版 ベータ/プレビュー",
    "url": "https://feedback.minecraft.net/hc/en-us/articles/51028856552845-Minecraft-Beta-Preview-27-0-22",
    "verdict": "new"
+  },
+  {
+   "source": "java",
+   "id": "26-4-1-release-candidate-1",
+   "title": "Minecraft 26.4.1 Release Candidate 1",
+   "date": "2026-12-10T10:08:56Z",
+   "kind": "Java版 プレリリース",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-1",
+   "verdict": "change"
   }
  ]
 }
