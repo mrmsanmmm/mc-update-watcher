@@ -24,7 +24,8 @@
    "26-4-release-candidate-1",
    "26-4-release-candidate-2",
    "26-4",
-   "26-4-1-release-candidate-1"
+   "26-4-1-release-candidate-1",
+   "26-4-1-release-candidate-3"
   ],
   "bedrock_beta": [
    "50285693907213",
@@ -51,7 +52,8 @@
    "48149564061965",
    "48021584755341",
    "47787720931213",
-   "50315932701837"
+   "50315932701837",
+   "51139845580557"
   ],
   "news": [
    "https://www.minecraft.net/en-us/article/twitchcon-gamedrop-name",
@@ -604,6 +606,24 @@
    "kind": "Java版 プレリリース",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-1",
    "verdict": "change"
+  },
+  {
+   "source": "bedrock_release",
+   "id": "51139845580557",
+   "title": "Minecraft: Bedrock Edition 26.71 Hotfix Changelog",
+   "date": "2026-12-14T11:43:37Z",
+   "kind": "統合版 修正版",
+   "url": "https://feedback.minecraft.net/hc/en-us/articles/51139845580557-Minecraft-Bedrock-Edition-26-71-Hotfix-Changelog",
+   "verdict": "change"
+  },
+  {
+   "source": "java",
+   "id": "26-4-1-release-candidate-3",
+   "title": "Minecraft 26.4.1 Release Candidate 3",
+   "date": "2026-12-15T14:17:22Z",
+   "kind": "Java版 プレリリース",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
+   "verdict": "minor"
   }
  ]
 }

@@ -743,4 +743,17 @@ URL:https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candi
  date-1
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:h-bedrock_release-51139845580557@mc-update-watcher
+DTSTAMP:20261214T114337Z
+DTSTART:20261214T114337Z
+DTEND:20261214T115837Z
+SUMMARY:🔄 Minecraft: Bedrock Edition 26.71 Hotfix Changelog（仕様変
+ 更あり）
+DESCRIPTION:統合版 修正版\nhttps://feedback.minecraft.net/hc/en-us/a
+ rticles/51139845580557-Minecraft-Bedrock-Edition-26-71-Hotfix-Changelog
+URL:https://feedback.minecraft.net/hc/en-us/articles/51139845580557-Minecr
+ aft-Bedrock-Edition-26-71-Hotfix-Changelog
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
