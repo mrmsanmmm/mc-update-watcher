@@ -25,7 +25,8 @@
    "26-4-release-candidate-2",
    "26-4",
    "26-4-1-release-candidate-1",
-   "26-4-1-release-candidate-3"
+   "26-4-1-release-candidate-3",
+   "26-4-1-release-candidate-4"
   ],
   "bedrock_beta": [
    "50285693907213",
@@ -624,6 +625,15 @@
    "date": "2026-12-15T14:17:22Z",
    "kind": "Java版 プレリリース",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
+   "verdict": "minor"
+  },
+  {
+   "source": "java",
+   "id": "26-4-1-release-candidate-4",
+   "title": "Minecraft 26.4.1 Release Candidate 4",
+   "date": "2026-12-16T13:12:00Z",
+   "kind": "Java版 プレリリース",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-4",
    "verdict": "minor"
   }
  ]
