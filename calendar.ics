@@ -756,4 +756,15 @@ URL:https://feedback.minecraft.net/hc/en-us/articles/51139845580557-Minecr
  aft-Bedrock-Edition-26-71-Hotfix-Changelog
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:h-java-26-4-1@mc-update-watcher
+DTSTAMP:20261217T143640Z
+DTSTART:20261217T143640Z
+DTEND:20261217T145140Z
+SUMMARY:🔄 Minecraft: Java Edition 26.4.1（仕様変更あり）
+DESCRIPTION:Java版 修正版\nhttps://www.minecraft.net/en-us/article/min
+ ecraft-java-edition-26-4-1
+URL:https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

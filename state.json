@@ -26,7 +26,8 @@
    "26-4",
    "26-4-1-release-candidate-1",
    "26-4-1-release-candidate-3",
-   "26-4-1-release-candidate-4"
+   "26-4-1-release-candidate-4",
+   "26-4-1"
   ],
   "bedrock_beta": [
    "50285693907213",
@@ -646,6 +647,15 @@
    "kind": "公式記事",
    "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
    "verdict": "minor"
+  },
+  {
+   "source": "java",
+   "id": "26-4-1",
+   "title": "Minecraft: Java Edition 26.4.1",
+   "date": "2026-12-17T14:36:40Z",
+   "kind": "Java版 修正版",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+   "verdict": "change"
   }
  ]
 }
