@@ -95,7 +95,10 @@
    "https://www.minecraft.net/en-us/article/let-s-play-seasons-realism-plus",
    "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
    "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-4",
-   "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge"
+   "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
+   "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+   "https://www.minecraft.net/en-us/article/farm-it",
+   "https://www.minecraft.net/en-us/article/new-years-sale-2026"
   ]
  },
  "history": [
@@ -656,6 +659,24 @@
    "kind": "Java版 修正版",
    "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
    "verdict": "change"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+   "title": "Minecraft: Java Edition 26.4.1",
+   "date": "2026-12-17T15:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+   "verdict": "minor"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/farm-it",
+   "title": "Build and run your own farm in Farm it!",
+   "date": "2026-12-17T19:00:00Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/farm-it",
+   "verdict": "minor"
   }
  ]
 }
