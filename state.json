@@ -98,7 +98,9 @@
    "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
    "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
    "https://www.minecraft.net/en-us/article/farm-it",
-   "https://www.minecraft.net/en-us/article/new-years-sale-2026"
+   "https://www.minecraft.net/en-us/article/new-years-sale-2026",
+   "https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026",
+   "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios"
   ]
  },
  "history": [
@@ -676,6 +678,15 @@
    "date": "2026-12-17T19:00:00Z",
    "kind": "公式記事",
    "url": "https://www.minecraft.net/en-us/article/farm-it",
+   "verdict": "minor"
+  },
+  {
+   "source": "news",
+   "id": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
+   "title": "Minecraft Dungeons now available on iOS",
+   "date": "2026-12-18T18:00:39Z",
+   "kind": "公式記事",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
    "verdict": "minor"
   }
  ]
